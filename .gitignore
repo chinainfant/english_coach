@@ -1,0 +1,14 @@
+# secrets — never commit
+.env
+
+# python
+__pycache__/
+*.pyc
+
+# run artifacts
+chat_log.jsonl
+evomap.log
+user_nodes.json
+user_nodes.tmp
+runs/
+.cleanup_backups/
